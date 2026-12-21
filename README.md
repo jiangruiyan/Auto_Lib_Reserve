@@ -56,7 +56,7 @@ gui.py（图形界面入口，内部调用下面两步）
 
 ### 方式一：使用打包好的 exe（适合小白）
 
-1. 到 Releases 页面下载安装包 `NKU_Auto_Lib_Reserve_v2.1.exe`，双击并按照提示进行安装，建议创建桌面快捷方式。
+1. 到 Releases 页面下载安装包 `NKU_Auto_Lib_Reserve_v2.1_setup.exe`，双击并按照提示进行安装，建议创建桌面快捷方式。
 2. 双击桌面快捷方式或者 `LibReserve.exe`，打开图形界面。
 3. 每天 **21:50 左右**：
    1. 点击「登录（Chrome）」或「登录（Edge）」，在弹出的浏览器里手动登录，成功后界面会显示 token 状态。
