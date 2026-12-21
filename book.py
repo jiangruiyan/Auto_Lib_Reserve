@@ -59,7 +59,7 @@ def load_config():
 
 def load_token():
     if not os.path.exists(TOKEN_PATH):
-        raise Fatal("找不到 token.txt，请先运行 login.exe 或者 get_token.py 并登录。")
+        raise Fatal("找不到 token.txt，请先通过图形化界面登录或者运行 get_token.py 并登录。")
     with open(TOKEN_PATH, encoding="utf-8") as f:
         token = f.read().strip()
     try:
@@ -67,7 +67,7 @@ def load_token():
         payload += "=" * (-len(payload) % 4)
         exp = json.loads(base64.urlsafe_b64decode(payload))["exp"]
     except Exception:
-        raise Fatal("token.txt 内容不正确，请重新运行 login.exe 或者 get_token.py。")
+        raise Fatal("token.txt 内容不正确，请重新通过图形化界面登录或者运行 get_token.py 并登录。")
     return token, exp
 
 def confirm_enter():
